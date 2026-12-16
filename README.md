@@ -84,7 +84,7 @@ Content-Type: application/json
     {
       "name": "Civic Engagement",
       "description": "Tools and platforms for civic participation...",
-      "softrUrl": "https://civictech.guide/...",
+      "url": "https://civictech.guide/category/civic-engagement",
       "type": "category"
     }
   ],
@@ -94,14 +94,14 @@ Content-Type: application/json
     {
       "name": "Lisbon",
       "description": "Projects, tools, and organizations based in Lisbon.",
-      "softrUrl": "https://ctfg.softr.app/place/?recordId=recrdWsd1k74PkZ6Z",
+      "url": "https://civictech.guide/places/lisbon",
       "type": "location"
     }
   ]
 }
 ```
 
-Each result has `name`, `description`, `softrUrl`, and `type` (`"category"`, `"issue"`, `"community"`, or `"location"`).
+Each result has `name`, `description`, `url`, and `type` (`"category"`, `"issue"`, `"community"`, or `"location"`).
 
 ### Locations
 
