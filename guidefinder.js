@@ -37,7 +37,7 @@
       const name = (c.type === 'issue' || c.type === 'community')
         ? c.name.split(' ').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ')
         : c.name;
-      return `<a class="gf-card" href="${escHtml(safeUrl(c.softrUrl))}" target="_blank" rel="noopener noreferrer">
+      return `<a class="gf-card" href="${escHtml(safeUrl(c.url || c.softrUrl))}" target="_blank" rel="noopener noreferrer">
         <div class="gf-card-name">${escHtml(name)}</div>
         ${c.description ? `<div class="gf-card-desc">${escHtml(c.description)}</div>` : ''}
         <span class="gf-card-cta">Explore →</span>
